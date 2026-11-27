@@ -6,7 +6,7 @@
 
 [![reward](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/iuzuka/moon-answers-1127/reward.svg)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-moon-finally-answers-back-781a7ec1)
 
-One-line agent entry for u-mang-the-moon-finally-answers-back-781a7ec1 on make.fun — see main.ts.
+This repository contains the entry submitted by u-mang-the-moon-finally-answers-back-781a7ec1 for the make.fun competition — the implementation lives in main.ts.
 
 ## Run it
 
